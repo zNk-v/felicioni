@@ -173,4 +173,46 @@
   /* ---------- Année footer ---------- */
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
+
+  // ---------- Avis Google : dates relatives, "Lire la suite", carrousel ----------
+  document.querySelectorAll('.gr-card__date[datetime]').forEach(function (t) {
+    var d = new Date(t.getAttribute('datetime')); if (isNaN(d)) return;
+    var days = Math.floor((Date.now() - d) / 864e5), txt;
+    if (days < 1) txt = "aujourd’hui";
+    else if (days < 7) txt = days === 1 ? 'hier' : 'il y a ' + days + ' jours';
+    else if (days < 30) { var w = Math.floor(days / 7); txt = w === 1 ? 'il y a une semaine' : 'il y a ' + w + ' semaines'; }
+    else if (days < 365) { var m = Math.floor(days / 30.44); txt = m <= 1 ? 'il y a un mois' : 'il y a ' + m + ' mois'; }
+    else { var y = Math.floor(days / 365.25); txt = y === 1 ? 'il y a un an' : 'il y a ' + y + ' ans'; }
+    t.textContent = txt;
+  });
+  document.querySelectorAll('.gr-card').forEach(function (card) {
+    var p = card.querySelector('.gr-card__text'), more = card.querySelector('.gr-card__more');
+    if (!p || !more) return;
+    if (p.scrollHeight > p.clientHeight + 2) {
+      more.hidden = false;
+      more.addEventListener('click', function () {
+        var open = card.classList.toggle('is-open');
+        more.textContent = open ? 'Réduire' : 'Lire la suite';
+      });
+    }
+  });
+  document.querySelectorAll('.gr-carousel').forEach(function (car) {
+    var track = car.querySelector('.gr-track'), btns = car.querySelectorAll('.gr-nav__btn');
+    if (!track) return;
+    function update() {
+      var max = track.scrollWidth - track.clientWidth - 2;
+      btns.forEach(function (b) { b.disabled = b.dataset.dir === '-1' ? track.scrollLeft <= 2 : track.scrollLeft >= max; });
+    }
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var card = track.querySelector('.gr-card');
+        var step = card ? card.getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || 16) : track.clientWidth;
+        track.scrollBy({ left: step * +b.dataset.dir, behavior: reduce ? 'auto' : 'smooth' });
+      });
+    });
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  });
+
 })();

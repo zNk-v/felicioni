@@ -92,4 +92,5 @@ Le comparateur utilise une **vraie paire alignée** fournie par le client (pelou
 - **Adresse** : 2 Impasse du Chasselas, 31170 Tournefeuille
 - **Horaires** : Lun–Ven 8h–18h · fermé sam/dim
 - **Note** : 5,0 / 5 sur 19 avis Google (JSON-LD + hero)
+- **Avis Google** (section `#avis`) : 18 cartes recopiées à la main depuis la fiche Google le 29/11/2026 (le 19ᵉ avis est une note sans texte). Photos de profil hébergées dans `img/avis/` (aucun appel à Google au chargement). Chaque `<time datetime>` porte une date approchée : `js/main.js` en tire « il y a X ». Nouvel avis : ajouter une carte `<li class="gr-card">` en tête de liste, sa photo dans `img/avis/`, puis passer le compteur à N+1 (meta description, og, twitter, JSON-LD `reviewCount`, hero, titre et encart de la section).
 - **Zone** : Tournefeuille, Colomiers, Plaisance-du-Touch, Cugnaux, Blagnac, Toulouse ouest + limitrophes

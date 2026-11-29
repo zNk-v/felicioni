@@ -32,7 +32,7 @@
 <!-- Perf : préchargement police + image hero -->
 <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/hero-terrasse-bois-pergola-renovation-720.webp" as="image" type="image/webp" media="(min-width:860px)">
-<link rel="stylesheet" href="css/styles.css?v=8">
+<link rel="stylesheet" href="css/styles.css?v=9">
 
 <!-- Données structurées -->
 <script type="application/ld+json">
@@ -331,27 +331,204 @@
 <section class="section" id="avis" style="background:var(--platre-2)">
   <div class="wrap">
     <p class="overline reveal">Ce que disent les clients</p>
-    <div class="reviews__head reveal">
-      <h2>Note 5,0 sur 19 avis</h2>
-      <span class="reviews__score"><span class="hero__stars" aria-hidden="true">★★★★★</span><span class="n">5,0</span></span>
+    <h2 class="reveal">Note 5,0 sur 19 avis Google</h2>
+    <div class="gr reveal">
+      <div class="gr-summary">
+        <div class="gr-summary__brand"><svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span>Avis Google</span></div>
+        <div class="gr-summary__score"><span class="gr-summary__n">5,0</span><span class="gr-stars gr-stars--lg" aria-label="Note moyenne 5 sur 5">★★★★★</span></div>
+        <p class="gr-summary__count">Basé sur <b>19 avis</b> vérifiables sur Google</p>
+        <a class="btn btn--primary gr-summary__cta" href="https://www.google.com/search?q=ENTREPRISE+FELICIONI#lrd=0x12aeb1a34ee38c7d:0xcb2ec152804d6e36,3,,," target="_blank" rel="noopener">Laisser un avis</a>
+        <a class="gr-summary__all" href="https://www.google.com/search?q=ENTREPRISE+FELICIONI#lrd=0x12aeb1a34ee38c7d:0xcb2ec152804d6e36,1,,," target="_blank" rel="noopener">Voir les 19 avis sur Google</a>
+      </div>
+      <div class="gr-carousel">
+        <ul class="gr-track" tabindex="0" aria-label="Avis clients Google">
+        <li class="gr-card">
+          <div class="gr-card__top">
+            <img class="gr-card__avatar" src="/img/avis/jonathan-zobeide.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <div class="gr-card__id"><span class="gr-card__name">Jonathan Zobeide</span><time class="gr-card__date" datetime="2026-11-08">il y a 3 semaines</time></div>
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          </div>
+          <div class="gr-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="gr-card__text">Tres bon artisan il nous a refait notre appartement de A a Z je recommande fortement</p>
+          <button class="gr-card__more" type="button" hidden>Lire la suite</button>
+        </li>
+        <li class="gr-card">
+          <div class="gr-card__top">
+            <img class="gr-card__avatar" src="/img/avis/eagle-protect.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <div class="gr-card__id"><span class="gr-card__name">EAGLE PROTECT</span><time class="gr-card__date" datetime="2026-02-28">il y a 9 mois</time></div>
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          </div>
+          <div class="gr-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="gr-card__text">L’Entreprise Felicioni a entièrement rénové ma villa et le résultat est remarquable. Qualité des matériaux, précision des détails et sérieux de l’équipe. Rare de voir un niveau d’exigence aussi élevé. Je suis extrêmement satisfait. Merci pour ce travail d’excellence.</p>
+          <button class="gr-card__more" type="button" hidden>Lire la suite</button>
+        </li>
+        <li class="gr-card">
+          <div class="gr-card__top">
+            <img class="gr-card__avatar" src="/img/avis/mathilde-trt.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <div class="gr-card__id"><span class="gr-card__name">Mathilde Trt</span><time class="gr-card__date" datetime="2026-01-29">il y a 10 mois</time></div>
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          </div>
+          <div class="gr-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="gr-card__text">J&#x27;ai fait appel à l&#x27;entreprise Felicioni et j&#x27;en suis pleinement satisfaite. Le travail effectué est d&#x27;excellente qualité, précis et réalisé avec beaucoup de sérieux.<br>Je vous remercie et je recommande cette entreprise les yeux fermés !</p>
+          <button class="gr-card__more" type="button" hidden>Lire la suite</button>
+        </li>
+        <li class="gr-card">
+          <div class="gr-card__top">
+            <img class="gr-card__avatar" src="/img/avis/skai-lafitte.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <div class="gr-card__id"><span class="gr-card__name">Skaï Lafitte</span><time class="gr-card__date" datetime="2025-11-29">il y a un an</time></div>
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          </div>
+          <div class="gr-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="gr-card__text">L’entreprise a refait ma salle de bain, je suis très heureuse du résultat, je recommande fortement l’entreprise Feliconi</p>
+          <button class="gr-card__more" type="button" hidden>Lire la suite</button>
+        </li>
+        <li class="gr-card">
+          <div class="gr-card__top">
+            <img class="gr-card__avatar" src="/img/avis/emma-huisman.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <div class="gr-card__id"><span class="gr-card__name">Emma Huisman</span><time class="gr-card__date" datetime="2026-01-29">il y a 10 mois</time></div>
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          </div>
+          <div class="gr-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="gr-card__text">Entreprise sérieuse, je recommande !<br>Salle de bain et cuisine ainsi que le carrelage refait à la perfection et avec beaucoup de goût sans exagération de prix<br>Merci à l’entreprise Felicioni</p>
+          <button class="gr-card__more" type="button" hidden>Lire la suite</button>
+        </li>
+        <li class="gr-card">
+          <div class="gr-card__top">
+            <img class="gr-card__avatar" src="/img/avis/nancy-figeac.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <div class="gr-card__id"><span class="gr-card__name">Nancy figeac</span><time class="gr-card__date" datetime="2026-02-28">il y a 9 mois</time></div>
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          </div>
+          <div class="gr-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="gr-card__text">Bonjour,la société felicioni m as fait l isolation de mon salon ,et je suis ravie du travail réalisé, merci a eux,très bon travail a recommandé</p>
+          <button class="gr-card__more" type="button" hidden>Lire la suite</button>
+        </li>
+        <li class="gr-card">
+          <div class="gr-card__top">
+            <img class="gr-card__avatar" src="/img/avis/amri-rabie.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <div class="gr-card__id"><span class="gr-card__name">Amri Rabie</span><time class="gr-card__date" datetime="2025-11-29">il y a un an</time></div>
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          </div>
+          <div class="gr-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="gr-card__text">Merci pour la salle de bain magnifique salle de bain réalisé</p>
+          <button class="gr-card__more" type="button" hidden>Lire la suite</button>
+        </li>
+        <li class="gr-card">
+          <div class="gr-card__top">
+            <img class="gr-card__avatar" src="/img/avis/simon-berthomier.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <div class="gr-card__id"><span class="gr-card__name">Simon Berthomier</span><time class="gr-card__date" datetime="2026-01-29">il y a 10 mois</time></div>
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          </div>
+          <div class="gr-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="gr-card__text">Société professionnelle, le travail est fait avec soin, je recommande ! Encore merci pour cette sublime salle de bain !</p>
+          <button class="gr-card__more" type="button" hidden>Lire la suite</button>
+        </li>
+        <li class="gr-card">
+          <div class="gr-card__top">
+            <img class="gr-card__avatar" src="/img/avis/christine-merault.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <div class="gr-card__id"><span class="gr-card__name">Christine Merault</span><time class="gr-card__date" datetime="2024-11-29">il y a 2 ans</time></div>
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          </div>
+          <div class="gr-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="gr-card__text">Toujours un régal de faire intervenir cette entreprise extrêmement sérieuse . Un travail parfait des professionnels compétents. Merci pour la terrasse faite chez ma mère. Travail excellent la maison a un autre cachet.👏👏👏👍. Bravo 👍</p>
+          <button class="gr-card__more" type="button" hidden>Lire la suite</button>
+        </li>
+        <li class="gr-card">
+          <div class="gr-card__top">
+            <img class="gr-card__avatar" src="/img/avis/samuel-pereira.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <div class="gr-card__id"><span class="gr-card__name">Samuel PEREIRA</span><time class="gr-card__date" datetime="2024-11-29">il y a 2 ans</time></div>
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          </div>
+          <div class="gr-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="gr-card__text">Entreprise sérieuse et très réactive , il on su me renseigner et m’aider pour le choix des matériaux. Très contant de leur travaille grâce à eux j’ai un super apparement rénover au goût du jour 5 étoile pour ma part je recommande</p>
+          <button class="gr-card__more" type="button" hidden>Lire la suite</button>
+        </li>
+        <li class="gr-card">
+          <div class="gr-card__top">
+            <img class="gr-card__avatar" src="/img/avis/florian-corrazin.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <div class="gr-card__id"><span class="gr-card__name">Corrazin Florian</span><time class="gr-card__date" datetime="2025-11-29">il y a un an</time></div>
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          </div>
+          <div class="gr-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="gr-card__text">Société sérieuse qui a rénover ma toiture et mes façades, très satisfaisant il ont réussis à récupérer la teinte initiale des facades et la toiture et comme neuve<br>Merci</p>
+          <button class="gr-card__more" type="button" hidden>Lire la suite</button>
+        </li>
+        <li class="gr-card">
+          <div class="gr-card__top">
+            <img class="gr-card__avatar" src="/img/avis/melanie-hernandez.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <div class="gr-card__id"><span class="gr-card__name">Melanie Hernandez</span><time class="gr-card__date" datetime="2025-11-29">il y a un an</time></div>
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          </div>
+          <div class="gr-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="gr-card__text">Professionnel, sérieux et réactif. Le travail a été fait avec soin, dans les délais, et avec un vrai sens du détail. Je recommande les yeux fermés!</p>
+          <button class="gr-card__more" type="button" hidden>Lire la suite</button>
+        </li>
+        <li class="gr-card">
+          <div class="gr-card__top">
+            <img class="gr-card__avatar" src="/img/avis/zoe-degans.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <div class="gr-card__id"><span class="gr-card__name">Zoé DEGANS</span><time class="gr-card__date" datetime="2025-11-29">il y a un an</time></div>
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          </div>
+          <div class="gr-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="gr-card__text">Entreprise très sérieuse je recommande les yeux fermés pour ma salle de bain luxueuse</p>
+          <button class="gr-card__more" type="button" hidden>Lire la suite</button>
+        </li>
+        <li class="gr-card">
+          <div class="gr-card__top">
+            <img class="gr-card__avatar" src="/img/avis/thomas-della-libera.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <div class="gr-card__id"><span class="gr-card__name">Thomas Della-Libera</span><time class="gr-card__date" datetime="2025-11-29">il y a un an</time></div>
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          </div>
+          <div class="gr-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="gr-card__text">Entreprise sérieuse, une salle de bain à la hauteur de nos espérances. Je recommande !</p>
+          <button class="gr-card__more" type="button" hidden>Lire la suite</button>
+        </li>
+        <li class="gr-card">
+          <div class="gr-card__top">
+            <img class="gr-card__avatar" src="/img/avis/frederique-mauri.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <div class="gr-card__id"><span class="gr-card__name">Mauri Frederique</span><time class="gr-card__date" datetime="2022-11-29">il y a 4 ans</time></div>
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          </div>
+          <div class="gr-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="gr-card__text">Entreprise serieuse, très bon rapport qualité prix, je recommande sans hésitation cet entreprise pour tout types de travaux (rénovation, nettoyage toiture...)</p>
+          <button class="gr-card__more" type="button" hidden>Lire la suite</button>
+        </li>
+        <li class="gr-card">
+          <div class="gr-card__top">
+            <img class="gr-card__avatar" src="/img/avis/marion-innocent.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <div class="gr-card__id"><span class="gr-card__name">Marion Innocent</span><time class="gr-card__date" datetime="2025-11-29">il y a un an</time></div>
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          </div>
+          <div class="gr-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="gr-card__text">Très bien, Enzo est réactif, je recommande</p>
+          <button class="gr-card__more" type="button" hidden>Lire la suite</button>
+        </li>
+        <li class="gr-card">
+          <div class="gr-card__top">
+            <img class="gr-card__avatar" src="/img/avis/natacha-darrieu.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <div class="gr-card__id"><span class="gr-card__name">Natacha Darrieu</span><time class="gr-card__date" datetime="2025-11-29">il y a un an</time></div>
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          </div>
+          <div class="gr-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="gr-card__text">Très bon rapport qualité prix, service de qualité. Je recommande vivement</p>
+          <button class="gr-card__more" type="button" hidden>Lire la suite</button>
+        </li>
+        <li class="gr-card">
+          <div class="gr-card__top">
+            <img class="gr-card__avatar" src="/img/avis/alicia-mouh.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <div class="gr-card__id"><span class="gr-card__name">Alicia Mouh</span><time class="gr-card__date" datetime="2022-11-29">il y a 4 ans</time></div>
+            <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          </div>
+          <div class="gr-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="gr-card__text">Je recommande fortement, entreprise réactive et très professionnel jusqu&#x27;au moindre détails !</p>
+          <button class="gr-card__more" type="button" hidden>Lire la suite</button>
+        </li>
+        </ul>
+        <div class="gr-nav">
+          <button class="gr-nav__btn" type="button" data-dir="-1" aria-label="Avis précédents"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button class="gr-nav__btn" type="button" data-dir="1" aria-label="Avis suivants"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
     </div>
-    <div class="reviews__grid">
-      <blockquote class="review reveal"><div class="review__stars" aria-label="5 étoiles sur 5">★★★★★</div>
-        <p>Très bon artisan, il nous a refait notre appartement de A à Z. Je recommande fortement.</p>
-        <div class="review__who">Avis Google — Rénovation complète d’appartement</div></blockquote>
-      <blockquote class="review reveal"><div class="review__stars" aria-label="5 étoiles sur 5">★★★★★</div>
-        <p>Rénovation complète de notre villa : qualité des matériaux, souci du détail et professionnalisme de l’équipe.</p>
-        <div class="review__who">Avis Google — Rénovation complète de villa</div></blockquote>
-      <blockquote class="review reveal"><div class="review__stars" aria-label="5 étoiles sur 5">★★★★★</div>
-        <p>Salle de bain, cuisine et carrelage refaits parfaitement et avec goût, sans prix exorbitant.</p>
-        <div class="review__who">Avis Google — Salle de bain, cuisine &amp; carrelage</div></blockquote>
-      <blockquote class="review reveal"><div class="review__stars" aria-label="5 étoiles sur 5">★★★★★</div>
-        <p>Isolation de notre salon : nous sommes ravis du travail effectué.</p>
-        <div class="review__who">Avis Google — Isolation</div></blockquote>
-    </div>
-    <p class="reveal" style="margin-top:1.75rem">
-      <a class="btn btn--ghost" href="https://www.google.com/search?q=ENTREPRISE+FELICIONI&amp;kgmid=/g/11rd00fwgs" target="_blank" rel="noopener">Voir les avis sur Google</a>
-    </p>
   </div>
 </section>
 
@@ -538,7 +715,7 @@
   <button class="lightbox__nav lightbox__nav--next" aria-label="Suivante">›</button>
 </div>
 
-<script src="js/main.js?v=9" defer></script>
+<script src="js/main.js?v=10" defer></script>
 <!-- Consentement cookies (RGPD/CNIL) + Google Analytics 4 : voir js/consent.js -->
 <script src="/js/consent.js" defer></script>
 </body>

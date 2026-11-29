@@ -254,14 +254,47 @@ main{overflow-x:clip}
 /* ============================================================
    AVIS
    ============================================================ */
-.reviews__head{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem;margin-top:.5rem}
-.reviews__score{display:inline-flex;align-items:center;gap:.6rem;font-weight:600}
-.reviews__score .n{font-family:var(--ff-display);font-stretch:var(--stretch);font-weight:800;font-size:1.9rem;color:var(--bleu)}
-.reviews__grid{display:grid;gap:1.1rem;margin-top:2rem}
-.review{background:#fff;border:1px solid var(--joint);border-radius:var(--r);padding:1.4rem 1.35rem;box-shadow:var(--sh)}
-.review__stars{color:#E8A81C;letter-spacing:2px;font-size:1rem}
-.review p{margin:.7rem 0 0;font-size:1.02rem;color:#2B3550}
-.review__who{margin-top:1rem;font-size:.88rem;color:var(--beton);font-weight:500}
+
+/* ---------- Avis Google (widget) ---------- */
+.gr{display:grid;gap:1.25rem;margin-top:1.75rem}
+.g-logo{width:20px;height:20px;flex:0 0 auto}
+.gr-stars{color:#FBBC04;letter-spacing:1px;font-size:1rem;line-height:1}
+.gr-stars--lg{font-size:1.35rem;letter-spacing:2px}
+.gr-summary{background:#fff;border:1px solid var(--joint);border-radius:var(--r);box-shadow:var(--sh);padding:1.5rem 1.4rem;display:flex;flex-direction:column;align-items:flex-start;gap:.55rem}
+.gr-summary__brand{display:flex;align-items:center;gap:.55rem;font-weight:600;color:var(--charbon)}
+.gr-summary__brand .g-logo{width:26px;height:26px}
+.gr-summary__score{display:flex;align-items:center;gap:.7rem}
+.gr-summary__n{font-family:var(--ff-display);font-stretch:var(--stretch);font-weight:800;font-size:2.6rem;line-height:1;color:var(--bleu)}
+.gr-summary__count{margin:0;color:var(--beton);font-size:.95rem}
+.gr-summary__count b{color:var(--charbon)}
+.gr-summary__cta{margin-top:.4rem}
+.gr-summary__all{font-size:.92rem;font-weight:600;color:var(--bleu);text-decoration:underline;text-underline-offset:3px}
+.gr-carousel{position:relative;min-width:0}
+.gr-track{list-style:none;margin:0;padding:.25rem .1rem 1rem;display:grid;grid-auto-flow:column;grid-auto-columns:85%;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;overscroll-behavior-x:contain}
+.gr-track::-webkit-scrollbar{display:none}
+.gr-track:focus-visible{outline:2px solid var(--bleu);outline-offset:4px;border-radius:var(--r)}
+.gr-card{scroll-snap-align:start;background:#fff;border:1px solid var(--joint);border-radius:var(--r);box-shadow:var(--sh);padding:1.2rem 1.2rem 1.1rem;display:flex;flex-direction:column;gap:.65rem}
+.gr-card__top{display:flex;align-items:center;gap:.7rem}
+.gr-card__avatar{width:40px;height:40px;border-radius:50%;object-fit:cover;background:var(--platre-2);flex:0 0 auto}
+.gr-card__id{display:flex;flex-direction:column;min-width:0;flex:1}
+.gr-card__name{font-weight:600;color:var(--charbon);font-size:.97rem;line-height:1.3;overflow-wrap:anywhere}
+.gr-card__date{font-size:.83rem;color:var(--beton)}
+.gr-card__text{margin:0;font-size:.98rem;line-height:1.55;color:#2B3550;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
+.gr-card.is-open .gr-card__text{-webkit-line-clamp:unset;display:block}
+.gr-card__more{align-self:flex-start;background:none;border:0;padding:0;font:inherit;font-size:.9rem;font-weight:600;color:var(--bleu);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.gr-nav{display:flex;gap:.5rem;justify-content:flex-end}
+.gr-nav__btn{width:42px;height:42px;border-radius:50%;border:1px solid var(--joint);background:#fff;color:var(--bleu);display:grid;place-items:center;cursor:pointer;box-shadow:var(--sh);transition:background .2s,color .2s,opacity .2s}
+.gr-nav__btn svg{width:20px;height:20px}
+.gr-nav__btn:hover:not(:disabled){background:var(--bleu);color:#fff}
+.gr-nav__btn:disabled{opacity:.35;cursor:default}
+@media (min-width:600px){.gr-track{grid-auto-columns:calc((100% - 1rem)/2)}}
+@media (min-width:960px){
+  .gr{grid-template-columns:260px 1fr;align-items:start}
+  .gr-summary{position:sticky;top:6rem}
+}
+@media (min-width:1100px){
+  .gr-track{grid-auto-columns:calc((100% - 2rem)/3)}
+}
 
 /* ============================================================
    MÉTHODE — chronologie 01→06
@@ -353,7 +386,6 @@ main{overflow-x:clip}
    ============================================================ */
 @media (min-width:600px){
   .prest__grid{grid-template-columns:repeat(2,1fr)}
-  .reviews__grid{grid-template-columns:repeat(2,1fr)}
   .steps{grid-template-columns:repeat(2,1fr)}
   .gallery{columns:3}
   .footer__grid{grid-template-columns:1.4fr 1fr 1fr}
@@ -377,7 +409,6 @@ main{overflow-x:clip}
   .compare{aspect-ratio:16/10}
   .compare--portrait{aspect-ratio:3/4}
   .contact__grid{grid-template-columns:.9fr 1.1fr}
-  .reviews__grid{grid-template-columns:repeat(2,1fr)}
 }
 /* Au-delà de la largeur du conteneur, le débord se calcule sur le viewport */
 @media (min-width:1120px){
