@@ -313,8 +313,10 @@ main{overflow-x:clip}
 .zone{background:var(--charbon);color:#fff}
 .zone h2{color:#fff}
 .zone__list{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.75rem}
-.zone__list span{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+.zone__list span,.zone__list a{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
   border-radius:100px;padding:.5rem 1rem;font-size:.95rem}
+.zone__list a{color:#fff;text-decoration:none;transition:background .2s,border-color .2s}
+.zone__list a:hover{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.4)}
 .zone__note{margin-top:1.5rem;color:#AEB6C4;font-size:.95rem;max-width:64ch}
 
 /* ============================================================
@@ -526,3 +528,20 @@ main{overflow-x:clip}
 .prose .compare{margin:2rem auto 0}
 .prose .compare__caption{color:var(--beton)}
 .prose .compare__caption b{color:var(--bleu)}
+
+/* ============================================================
+   PAGES VILLES (/renovation-<ville>/)
+   ============================================================ */
+.city__intro{display:grid;gap:1.5rem;align-items:start;margin-bottom:1rem}
+.city__intro .post__head{max-width:40rem}
+.city__badge{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.35rem;background:#fff;border:1px solid var(--joint);border-radius:var(--r);padding:.45rem .9rem;font-size:.9rem;color:var(--charbon);box-shadow:var(--sh);margin:0 0 1.1rem}
+.city__badge .hero__stars{color:#FBBC04}
+.city__lead{font-size:1.1rem;color:#33405A;margin:0 0 1.4rem;max-width:40rem}
+.city__photo{margin:0}
+.city__photo img{width:100%;max-height:520px;object-fit:cover}
+.city .postcta__actions .btn--ghost{color:var(--bleu);border-color:var(--bleu)}
+.city .postcta .btn--ghost{color:#fff;border-color:rgba(255,255,255,.5)}
+@media (min-width:860px){
+  .city__intro{grid-template-columns:1.15fr .85fr;gap:2.5rem}
+  .city__photo img{max-height:480px}
+}

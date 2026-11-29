@@ -5,6 +5,7 @@ RewriteEngine On
 
 # Notes de travail internes (SEO.md, README.md...) : jamais servies au public
 RewriteRule \.md$ - [R=404,NC,L]
+RewriteRule ^outils/ - [R=404,NC,L]
 
 # www.entreprise-felicioni.com -> entreprise-felicioni.com (une seule adresse officielle)
 RewriteCond %{HTTP_HOST} ^www\.entreprise-felicioni\.com$ [NC]
