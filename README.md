@@ -91,5 +91,5 @@ Le comparateur utilise une **vraie paire alignée** fournie par le client (pelou
 - **Nom** : Entreprise Felicioni · **Tél** : 06 87 81 45 85
 - **Adresse** : 2 Impasse du Chasselas, 31170 Tournefeuille
 - **Horaires** : Lun–Ven 8h–18h · fermé sam/dim
-- **Note** : 5,0 / 5 sur 18 avis Google (JSON-LD + hero)
+- **Note** : 5,0 / 5 sur 19 avis Google (JSON-LD + hero)
 - **Zone** : Tournefeuille, Colomiers, Plaisance-du-Touch, Cugnaux, Blagnac, Toulouse ouest + limitrophes

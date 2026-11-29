@@ -15,7 +15,7 @@ proche de zéro : inutile d'attaquer « rénovation maison » en national, on se
 
 Ce qui joue en notre faveur :
 
-- Enzo a **18 avis Google à 5,0**. C'est le signal local le plus fort qui existe.
+- Enzo a **19 avis Google à 5,0**. C'est le signal local le plus fort qui existe.
 - Le site a **19 photos de chantier exclusives**, géolocalisées, jamais vues ailleurs.
   Aucun concurrent ne peut copier ça.
 - Les chantiers sont réels et nommés : Merville, Pompertuzat, Préserville,
