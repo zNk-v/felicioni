@@ -3,6 +3,9 @@ ErrorDocument 404 /404.html
 
 RewriteEngine On
 
+# Notes de travail internes (SEO.md, README.md...) : jamais servies au public
+RewriteRule \.md$ - [R=404,NC,L]
+
 # www.entreprise-felicioni.com -> entreprise-felicioni.com (une seule adresse officielle)
 RewriteCond %{HTTP_HOST} ^www\.entreprise-felicioni\.com$ [NC]
 RewriteRule ^ https://entreprise-felicioni.com%{REQUEST_URI} [R=301,L]
