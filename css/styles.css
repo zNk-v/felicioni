@@ -270,7 +270,7 @@ main{overflow-x:clip}
 .gr-summary__cta{margin-top:.4rem}
 .gr-summary__all{font-size:.92rem;font-weight:600;color:var(--bleu);text-decoration:underline;text-underline-offset:3px}
 .gr-carousel{position:relative;min-width:0}
-.gr-track{list-style:none;margin:0;padding:.25rem .1rem 1rem;display:grid;grid-auto-flow:column;grid-auto-columns:85%;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;overscroll-behavior-x:contain}
+.gr-track{list-style:none;margin:0;padding:.25rem .1rem 1rem;display:grid;grid-auto-flow:column;grid-auto-columns:85%;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:.1rem;scroll-behavior:smooth;scrollbar-width:none;overscroll-behavior-x:contain}
 .gr-track::-webkit-scrollbar{display:none}
 .gr-track:focus-visible{outline:2px solid var(--bleu);outline-offset:4px;border-radius:var(--r)}
 .gr-card{scroll-snap-align:start;background:#fff;border:1px solid var(--joint);border-radius:var(--r);box-shadow:var(--sh);padding:1.2rem 1.2rem 1.1rem;display:flex;flex-direction:column;gap:.65rem}
