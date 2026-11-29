@@ -136,7 +136,9 @@
     });
   }
 
-  /* ---------- Formulaire (validation + honeypot + Formspree) ---------- */
+  /* ---------- Formulaire (validation + honeypot + relais sitaly-forms) ----------
+     Le relais Sitaly envoie la demande par e-mail à Enzo (via Brevo). Il attend
+     name, phone, message (obligatoire), subject ; le champ piège s'appelle website. */
   var form = document.getElementById('devis-form');
   if (form) {
     var okBox = form.querySelector('.form__msg--ok');
@@ -149,15 +151,20 @@
       if (!form.checkValidity()) { form.reportValidity(); return; }
 
       var action = form.getAttribute('action') || '';
-      if (action.indexOf('[FORMSPREE_ID]') !== -1 || action === '') {
-        // Formspree pas encore branché : on informe sans faire échouer silencieusement
-        errBox.textContent = 'Le formulaire n’est pas encore activé. Appelez-nous directement au 06 87 81 45 85.';
-        errBox.style.display = 'block';
-        return;
-      }
+      var val = function (n) { var el = form.querySelector('[name="' + n + '"]'); return el ? el.value.trim() : ''; };
+      var projet = val('type_projet');
+      var msg = val('message');
+      var payload = {
+        name: val('nom'),
+        phone: val('telephone'),
+        subject: 'Demande de devis' + (projet ? ' : ' + projet : ''),
+        message: 'Type de projet : ' + (projet || 'non précisé') + '\n\n' + (msg || '(pas de message, rappeler le client)') +
+          '\n\nPage : ' + location.pathname,
+        website: val('_gotcha')
+      };
       var btn = form.querySelector('button[type="submit"]');
       var label = btn.textContent; btn.disabled = true; btn.textContent = 'Envoi…';
-      fetch(action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+      fetch(action, { method: 'POST', body: JSON.stringify(payload), headers: { 'Content-Type': 'application/json', Accept: 'application/json' } })
         .then(function (r) {
           if (r.ok) { form.reset(); okBox.style.display = 'block'; okBox.scrollIntoView({ block: 'center' }); if (window.efTrack) window.efTrack('generate_lead', { formulaire: 'devis' }); }
           else throw new Error('bad');
