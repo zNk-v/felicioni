@@ -181,8 +181,8 @@
     if (days < 1) txt = "aujourd’hui";
     else if (days < 7) txt = days === 1 ? 'hier' : 'il y a ' + days + ' jours';
     else if (days < 30) { var w = Math.floor(days / 7); txt = w === 1 ? 'il y a une semaine' : 'il y a ' + w + ' semaines'; }
-    else if (days < 365) { var m = Math.floor(days / 30.44); txt = m <= 1 ? 'il y a un mois' : 'il y a ' + m + ' mois'; }
-    else { var y = Math.floor(days / 365.25); txt = y === 1 ? 'il y a un an' : 'il y a ' + y + ' ans'; }
+    else if (days < 360) { var m = Math.min(11, Math.max(1, Math.round(days / 30.44))); txt = m === 1 ? 'il y a un mois' : 'il y a ' + m + ' mois'; }
+    else { var y = Math.max(1, Math.floor((days + 5) / 365.25)); txt = y === 1 ? 'il y a un an' : 'il y a ' + y + ' ans'; }
     t.textContent = txt;
   });
   document.querySelectorAll('.gr-card').forEach(function (card) {
