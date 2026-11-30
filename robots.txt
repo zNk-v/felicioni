@@ -1,4 +1,19 @@
 User-agent: *
 Allow: /
 
+# Moteurs de réponse IA : accès autorisé pour qu'ils puissent citer le site
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: MistralAI-User
+Allow: /
+
 Sitemap: https://entreprise-felicioni.com/sitemap.xml
