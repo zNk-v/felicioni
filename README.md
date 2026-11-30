@@ -94,3 +94,11 @@ Le comparateur utilise une **vraie paire alignée** fournie par le client (pelou
 - **Note** : 5,0 / 5 sur 19 avis Google (JSON-LD + hero)
 - **Avis Google** (section `#avis`) : 18 cartes recopiées à la main depuis la fiche Google le 29/11/2026 (le 19ᵉ avis est une note sans texte). Photos de profil hébergées dans `img/avis/` (aucun appel à Google au chargement). Chaque `<time datetime>` porte une date approchée : `js/main.js` en tire « il y a X ». Nouvel avis : ajouter une carte `<li class="gr-card">` en tête de liste, sa photo dans `img/avis/`, puis passer le compteur à N+1 (meta description, og, twitter, JSON-LD `reviewCount`, hero, titre et encart de la section).
 - **Zone** : Tournefeuille, Colomiers, Plaisance-du-Touch, Cugnaux, Blagnac, Toulouse ouest + limitrophes
+
+## Visibilité dans les IA (30/11/2026)
+
+- `llms.txt` à la racine : fiche d'identité et pages clés pour ChatGPT, Claude, Perplexity. À mettre à jour si le nombre d'avis, les prestations ou les pages changent.
+- `robots.txt` autorise nommément les robots IA (OAI-SearchBot, GPTBot, ClaudeBot, PerplexityBot, Google-Extended…).
+- Accueil : section FAQ `#faq` + JSON-LD `FAQPage` ; JSON-LD de l'entreprise enrichi (fondateur, date de création, SIRET, sameAs, catalogue de services).
+- `ddc82d05b0b449ee9a06578c2cd537eb.txt` : clé IndexNow (Bing, source de ChatGPT et Copilot). Ne jamais la supprimer. Pour signaler une page nouvelle ou modifiée :
+  `curl -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json' -d '{"host":"entreprise-felicioni.com","key":"ddc82d05b0b449ee9a06578c2cd537eb","urlList":["https://entreprise-felicioni.com/..."]}'`
